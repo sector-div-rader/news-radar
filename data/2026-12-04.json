@@ -2,6 +2,61 @@
   "date": "2026-12-04",
   "items": [
     {
+      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "summary": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+      "category": "科技",
+      "source": "TechCrunch",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+      "category": "科技",
+      "source": "TechCrunch",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "category": "科技",
+      "source": "TechCrunch",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "category": "科技",
+      "source": "TechCrunch",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+      "category": "科技",
+      "source": "TechCrunch",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-04"
+    },
+    {
       "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
       "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
       "summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
@@ -31,9 +86,9 @@
       "date": "2026-12-04"
     },
     {
-      "title": "Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’",
+      "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
       "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
-      "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robin Denholm said.",
+      "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
       "category": "科技",
       "source": "TechCrunch",
       "keywords": [
@@ -44,7 +99,7 @@
     {
       "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
       "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
-      "summary": "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
+      "summary": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
       "category": "科技",
       "source": "TechCrunch",
       "keywords": [
@@ -108,51 +163,44 @@
       "date": "2026-12-04"
     },
     {
-      "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
-      "url": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/",
-      "summary": "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too. Turns out, they might be looking for someone else.",
+      "title": "Reframing reality",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the vid",
       "category": "科技",
-      "source": "TechCrunch",
-      "keywords": [],
-      "date": "2026-12-04"
-    },
-    {
-      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-      "category": "科技",
-      "source": "TechCrunch",
+      "source": "The Verge",
       "keywords": [
         "AI"
       ],
       "date": "2026-12-04"
     },
     {
-      "title": "Backbone expands into PC gaming and debuts its new PlayStation-style controller",
-      "url": "https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/",
-      "summary": "The company adds PC gaming and a $99.99 Backbone Neo, designed with Sony, to bring familiar PlayStation controls to its device.",
+      "title": "Googlebooks now let you remap Caps Lock",
+      "url": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
+      "summary": "Google has addressed a notable gripe on Googlebook devices: you can now have a dedicated Caps Lock key again instead of relying on Shift keys or shortcuts. The December 2026 Googlebook update adds the ability to remap the Quick Insert button, which replaced the usual Caps Lock key and instead requir",
       "category": "科技",
-      "source": "TechCrunch",
-      "keywords": [],
-      "date": "2026-12-04"
-    },
-    {
-      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
-      "category": "科技",
-      "source": "TechCrunch",
+      "source": "The Verge",
       "keywords": [
         "AI"
       ],
       "date": "2026-12-04"
     },
     {
-      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+      "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The reason they avoided the",
       "category": "科技",
-      "source": "TechCrunch",
+      "source": "The Verge",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Silicon Valley, is this your king?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Ba",
+      "category": "科技",
+      "source": "The Verge",
       "keywords": [
         "AI"
       ],
@@ -217,48 +265,6 @@
       "title": "OpenAI slapped with a human rights complaint over its climate pollution",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
       "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitig",
-      "category": "科技",
-      "source": "The Verge",
-      "keywords": [
-        "AI"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "title": "Sony is offering preorders for refurbished PS5s — this is where we’re at",
-      "url": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
-      "summary": "If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Third-party sellers are happy to gouge the price, but an opportunity to get one while also saving some money? I must [&#8230;",
-      "category": "科技",
-      "source": "The Verge",
-      "keywords": [],
-      "date": "2026-12-04"
-    },
-    {
-      "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
-      "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
-      "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X, and you were lucky enough find one available at full price, if at all. However, [&#",
-      "category": "科技",
-      "source": "The Verge",
-      "keywords": [
-        "AI"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-      "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo",
-      "category": "科技",
-      "source": "The Verge",
-      "keywords": [
-        "AI"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "title": "My AI shopping agent failed me on Black Friday",
-      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-      "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autono",
       "category": "科技",
       "source": "The Verge",
       "keywords": [
@@ -416,6 +422,26 @@
       "date": "2026-12-04"
     },
     {
+      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+      "summary": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation writ",
+      "category": "宇宙",
+      "source": "NASA",
+      "keywords": [],
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Major Storm Soaks Southern California",
+      "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+      "summary": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
+      "category": "宇宙",
+      "source": "NASA",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-04"
+    },
+    {
       "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
       "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
       "summary": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the ",
@@ -492,22 +518,62 @@
       "date": "2026-12-04"
     },
     {
-      "title": "America’s First Homestead Claim",
-      "url": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
-      "summary": "The rectangular grid that covers portions of the U.S. Great Plains region is partly the result of the Homestead Act of 1862.",
-      "category": "宇宙",
-      "source": "NASA",
+      "title": "Attacks on Black Sea Shipping Threaten Global Food Supplies",
+      "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
+      "summary": "Russia and Ukraine had good harvests this year, but food the world needs can’t get out, as commercial ships stay away from the Black Sea, now the world’s deadliest waterway.",
+      "category": "時事",
+      "source": "NYT > World News",
       "keywords": [
         "AI"
       ],
       "date": "2026-12-04"
     },
     {
-      "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
-      "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
-      "summary": "On Nov. 17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station. The event also recognized teams on Earth for helping ensure a safe and",
-      "category": "宇宙",
-      "source": "NASA",
+      "title": "Spain Let 1 Million Migrants Apply for Amnesty. This Is the Story of One.",
+      "url": "https://www.nytimes.com/2026/12/04/world/europe/spain-immigrant-sanchez-legalization.html",
+      "summary": "Juan Bedoya, an undocumented migrant in Spain, applied for legal status as part of a mass legalization scheme created by the outgoing Spanish government.",
+      "category": "時事",
+      "source": "NYT > World News",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "title": "‘The Question Is Why’: Europe Ponders Motive as Russia Amplifies Derided Transcript",
+      "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
+      "summary": "A purported conversation between the French and British leaders is widely considered bogus. So why is Moscow so eager to spread it?",
+      "category": "時事",
+      "source": "NYT > World News",
+      "keywords": [],
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get them Back.",
+      "url": "https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html",
+      "summary": "Zeynep Boz’s work seeking to bring home looted Turkish antiquities has put her at odds with prominent museums and wealthy collectors.",
+      "category": "時事",
+      "source": "NYT > World News",
+      "keywords": [],
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Fire at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+      "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+      "summary": "The authorities said that the situation was under control.",
+      "category": "時事",
+      "source": "NYT > World News",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Nepal’s Official Death Toll From Summer Floods Rises Past 5,000",
+      "url": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
+      "summary": "Thousands of people who went missing after the deadly Himalayan landslide and glacial collapse in August were declared dead this week. Here’s what to know.",
+      "category": "時事",
+      "source": "NYT > World News",
       "keywords": [],
       "date": "2026-12-04"
     },
@@ -523,7 +589,7 @@
       "date": "2026-12-04"
     },
     {
-      "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Will Return Home",
+      "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
       "url": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
       "summary": "His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.",
       "category": "時事",
@@ -594,73 +660,9 @@
       "date": "2026-12-04"
     },
     {
-      "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
-      "url": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
-      "summary": "Firefighters were almost done at the opera house in Kyiv when a building nearby was gutted. A day of relentless attacks on the Ukrainian capital was not over.",
-      "category": "時事",
-      "source": "NYT > World News",
-      "keywords": [
-        "AI"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "title": "Harry and Meghan Are Denied Taxpayer-Funded Security Once More",
-      "url": "https://www.nytimes.com/2026/12/03/world/europe/harry-meghan-security-royal-family-uk.html",
-      "summary": "A committee overseeing high-profile security in Britain said the couple did not need more protection, a blow in a long-running battle over safety.",
-      "category": "時事",
-      "source": "NYT > World News",
-      "keywords": [
-        "AI"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "title": "Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis",
-      "url": "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html",
-      "summary": "Gadi Eisenkot’s bid to unseat Benjamin Netanyahu as prime minister could depend on striking a deal with an ultra-Orthodox Jewish party.",
-      "category": "時事",
-      "source": "NYT > World News",
-      "keywords": [],
-      "date": "2026-12-04"
-    },
-    {
-      "title": "‘Look How Smug He Is’: Relatives of Slain Filipinos Watch Duterte Trial",
-      "url": "https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html",
-      "summary": "Families of victims of Rodrigo Duterte’s so-called war on drugs in the Philippines have long waited for accountability. The former president is now being tried in The Hague.",
-      "category": "時事",
-      "source": "NYT > World News",
-      "keywords": [
-        "AI"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "title": "Ukraine Women Raped by Russian Soldiers Seek Justice",
-      "url": "https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html",
-      "summary": "Iryna Dovhan knew she was not alone in accusing Russian soldiers of rape in Ukraine. Then she set out to prove it.",
-      "category": "時事",
-      "source": "NYT > World News",
-      "keywords": [
-        "AI"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "title": "Spanish Police Ask to Investigate Pedro Sánchez",
-      "url": "https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html",
-      "summary": "Critics of Pedro Sánchez, Spain’s caretaker prime minister, have long accused his allies of graft. On Wednesday, he faced direct allegations himself for the first time. His office declined to comment.",
-      "category": "時事",
-      "source": "NYT > World News",
-      "keywords": [
-        "AI"
-      ],
-      "date": "2026-12-04"
-    },
-    {
-      "title": "There’s More Than One Way to Smuggle a Story Out of Communist Poland",
-      "url": "https://www.nytimes.com/2026/12/03/world/europe/communism-poland-journalism.html",
-      "summary": "Defiant shipyard workers showed this reporter that Communism wasn’t long for this world.",
+      "title": "El Niño Drives Peru’s Anchovies Out of Reach",
+      "url": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
+      "summary": "El Niño is sending shock waves through the global seafood industry by driving anchovies, a key ingredient in food for farmed fish, beyond the reach of fishermen.",
       "category": "時事",
       "source": "NYT > World News",
       "keywords": [],
