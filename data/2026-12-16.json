@@ -1,0 +1,656 @@
+{
+  "date": "2026-12-16",
+  "items": [
+    {
+      "title": "Tesla gets green light to sell its assisted driving software across the EU",
+      "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+      "summary": "The 27-member European Union voted to approve Tesla's advanced driving system, helping Elon Musk possibly achieve one of the goals he needs for his $1 trillion pay package.",
+      "category": "科技",
+      "source": "TechCrunch",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "GM’s CEO succession plans are being shaped by AI, autonomy, and robotics",
+      "url": "https://techcrunch.com/2026/12/15/gms-ceo-succession-plans-are-being-shaped-by-ai-autonomy-and-robotics/",
+      "summary": "Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to Chair and CEO Mary Barra.",
+      "category": "科技",
+      "source": "TechCrunch",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Apple expands the App Store’s business model by letting devs offer group subscriptions",
+      "url": "https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/",
+      "summary": "Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
+      "category": "科技",
+      "source": "TechCrunch",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
+      "category": "科技",
+      "source": "TechCrunch",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays",
+      "url": "https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/",
+      "summary": "The discount for the new convenience option could help Amazon push people to buy or renew their Prime subscriptions, the retailer hopes.",
+      "category": "科技",
+      "source": "TechCrunch",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "MetLife confirms data breach after November cyberattack",
+      "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+      "summary": "The benefits giant, which has over 100 million customers worldwide, is the latest financial services company to be hacked.",
+      "category": "科技",
+      "source": "TechCrunch",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "category": "科技",
+      "source": "TechCrunch",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+      "category": "科技",
+      "source": "TechCrunch",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+      "category": "科技",
+      "source": "TechCrunch",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
+      "category": "科技",
+      "source": "TechCrunch",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Shine Fusion raises over $300M for its unorthodox path to fusion power",
+      "url": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/",
+      "summary": "Shine Fusion isn't building a demonstration power plant, and it doesn't plan to anytime soon. But investors like its approach to fusion power anyway.",
+      "category": "科技",
+      "source": "TechCrunch",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+      "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+      "summary": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.",
+      "category": "科技",
+      "source": "TechCrunch",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "category": "科技",
+      "source": "TechCrunch",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+      "summary": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
+      "category": "科技",
+      "source": "TechCrunch",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "category": "科技",
+      "source": "TechCrunch",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Nintendo’s Switch 2 Pro Controller is receiving a rare discount right now",
+      "url": "https://www.theverge.com/gadgets/1050034/nintendo-switch-2-pro-controller-deal-woot-holiday-sale-2026",
+      "summary": "Thanks to Woot’s ongoing Super Awesome Holiday Gaming Sale, you can now save on a number of excellent items, including Nintendo’s Switch 2 Pro Controller. That brings the price down to $82.99 with a 90-day warranty, which is $7 off its usual tag and one of the lowest prices we’ve seen for a non-refu",
+      "category": "科技",
+      "source": "The Verge",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "I tried Apple’s new indoor security camera",
+      "url": "https://www.theverge.com/tech/1056241/apple-home-collection-lg-indoor-camera-hands-on",
+      "summary": "I've had Apple's new Home Collection smart home devices in my hands for under 24 hours, and so far I've been impressed with how easy setup has been. Thanks to a new NFC pairing process, I didn't even need to power on the new cameras, door lock, and thermostat to start pairing directly to Apple [&#82",
+      "category": "科技",
+      "source": "The Verge",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous year",
+      "category": "科技",
+      "source": "The Verge",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database o",
+      "category": "科技",
+      "source": "The Verge",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Public’s new trading platform is built around AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared",
+      "category": "科技",
+      "source": "The Verge",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "The Dia browser is going all in on the split screen",
+      "url": "https://www.theverge.com/tech/1056331/dia-browser-splits-ai",
+      "summary": "The team at The Browser Company has been building an AI-centric browser called Dia for the last couple of years. You know what they've learned? \"I don't think anyone gives a fuck about AI,\" CEO Josh Miller says. \"And I think people hate it more than anything.\" That might sound like it puts an AI [&#",
+      "category": "科技",
+      "source": "The Verge",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Tesla gets the green light for FSD rollout in Europe",
+      "url": "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout",
+      "summary": "Tesla's Assisted Driving system has secured European Union backing, clearing a regulatory hurdle that brings the vehicle maker closer to rolling it out across the bloc. After EU countries voted to broadly approve the assistive driving tech, Tesla announced on X that the software is \"ready to go,\" an",
+      "category": "科技",
+      "source": "The Verge",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Apple begins shipping Mac Minis assembled in Houston",
+      "url": "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston",
+      "summary": "Apple says the first Mac minis \"assembled in Houston with components sourced from around the world\" are starting to ship and are expected to reach customers next week. In February, Apple said that it would produce Mac minis at the site, doubling its size, and in today's announcement, new CEO John Te",
+      "category": "科技",
+      "source": "The Verge",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening",
+      "url": "https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening",
+      "summary": "Spotify subscribers with Premium Individual, Premium Duo, or Premium Family plans get 15 hours of audiobook listening per month, but that can be expanded to 30 hours with the Audiobooks Plus add-on the streamer introduced last year. Today, Spotify is introducing a new Audiobooks Plus add-on that inc",
+      "category": "科技",
+      "source": "The Verge",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Insta360’s Toast is a pocket-sized color E Ink photo frame",
+      "url": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame",
+      "summary": "Previously only available to consumers on pricey tablets and big digital posters, E Ink's Spectra 6 display technology, which is better at reproducing colors than the screens used in e-readers like the Amazon Kindle Colorsoft, is finally becoming more accessible. Insta360's new Toast is similar to A",
+      "category": "科技",
+      "source": "The Verge",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Stocks Sink in Broad AI Rout Sparked by China's DeepSeek",
+      "url": "https://www.wsj.com/articles/nikkei-may-rise-as-weak-yen-raises-earnings-hopes-776a8056?mod=rss_markets_main",
+      "summary": "U.S. stocks were mostly lower, with the Nasdaq leading declines as makers of AI infrastructure suffered steep falls, many in the double digits. Nvidia was down 16%.",
+      "category": "商業",
+      "source": "WSJ.com: Markets",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Comex Gold, Silver Settle Lower",
+      "url": "https://www.wsj.com/articles/gold-edges-lower-feds-rate-decision-in-focus-09dbfceb?mod=rss_markets_main",
+      "summary": "Gold settled 1.4% lower, down two of the past three sessions, and silver fell 2.5%, down three of the past four sessions.",
+      "category": "商業",
+      "source": "WSJ.com: Markets",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "DeepSeek Won't Sink U.S. AI Titans",
+      "url": "https://www.wsj.com/articles/deepseek-us-ai-stocks-nvidia-broadcom-6cdfae81?mod=rss_markets_main",
+      "summary": "Panic fueling the selloff of Nvidia, Broadcom and other tech giants is overblown.",
+      "category": "商業",
+      "source": "WSJ.com: Markets",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Financial Services Roundup: Market Talk",
+      "url": "https://www.wsj.com/articles/financial-services-roundup-market-talk-94f52cba?mod=rss_markets_main",
+      "summary": "Gain insight on Experian, SoFi Technologies and more in the latest Market Talks covering Financial Services.",
+      "category": "商業",
+      "source": "WSJ.com: Markets",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat",
+      "url": "https://www.wsj.com/articles/arabica-coffee-prices-hit-new-high-on-u-s-colombia-tariff-spat-582446fe?mod=rss_markets_main",
+      "summary": "Arabica coffee prices hit a record level, as traders digested the withdrawal of President Trump’s threats to impose tariffs and economic sanctions on Colombia.",
+      "category": "商業",
+      "source": "WSJ.com: Markets",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Swiss franc, Japanese yen Rise as DeepSeek News Boosts Safe Havens",
+      "url": "https://www.wsj.com/articles/safe-haven-currencies-strengthen-amid-fears-over-global-tariffs-9964e17a?mod=rss_markets_main",
+      "summary": "The Yen and Swiss Franc were stronger against the dollar as investors sought safe havens after Chinese start-up DeepSeek’s new AI model hit U.S. tech stocks.",
+      "category": "商業",
+      "source": "WSJ.com: Markets",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Natural Gas Falls on Shifting Weather Forecasts",
+      "url": "https://www.wsj.com/articles/u-s-natural-gas-futures-fall-on-shifting-weather-forecasts-1ef3e457?mod=rss_markets_main",
+      "summary": "U.S. natural gas futures fell after weekend updates took some of the chill out of early February weather forecasts.",
+      "category": "商業",
+      "source": "WSJ.com: Markets",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Building-Products Distributor QXO Launches Hostile Bid for Beacon",
+      "url": "https://www.wsj.com/articles/building-products-distributor-qxo-launching-hostile-bid-for-beacon-de024410?mod=rss_markets_main",
+      "summary": "QXO is taking its offer directly to shareholders after being rebuffed on several occasions.",
+      "category": "商業",
+      "source": "WSJ.com: Markets",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Natural-Gas Firm Diversified Energy Strikes Deal for Permian Basin Player",
+      "url": "https://www.wsj.com/articles/natural-gas-firm-diversified-energy-nears-deal-for-permian-basin-player-4c1c5ff5?mod=rss_markets_main",
+      "summary": "Maverick Natural Resources has operations in Texas and Oklahoma.",
+      "category": "商業",
+      "source": "WSJ.com: Markets",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "What's New This Tax Season That Can Save You Money",
+      "url": "https://www.wsj.com/articles/tax-season-2024-irs-filing-dates-explained-628a8b37?mod=rss_markets_main",
+      "summary": "There are some new wrinkles, especially for those who sell things online or bought an EV.",
+      "category": "商業",
+      "source": "WSJ.com: Markets",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Chinese Investors With Few Options Turn to Dividends",
+      "url": "https://www.wsj.com/articles/chinese-investors-with-few-options-turn-to-dividends-ad31dcc4?mod=rss_markets_main",
+      "summary": "Companies with good payouts are now the hottest bet in China markets.",
+      "category": "商業",
+      "source": "WSJ.com: Markets",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "U.S. Treasury Yields Fall But Direction for Long-End Yields Still Seen Upward",
+      "url": "https://www.wsj.com/articles/jgbs-consolidate-supported-by-u-s-treasurys-gains-7edccc7d?mod=rss_markets_main",
+      "summary": "The 10-year U.S. Treasury yield fell and ING said the the long end of the Treasury curve will continue trading at higher yields even as Trump hasn’t delivered anything to shock markets so far.",
+      "category": "商業",
+      "source": "WSJ.com: Markets",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Russia's Crude Exports Fairly Stable Despite U.S. Sanctions, Goldman Says",
+      "url": "https://www.wsj.com/articles/oil-futures-fall-after-trump-calls-for-tariffs-on-colombia-5b2a178c?mod=rss_markets_main",
+      "summary": "Oil edged lower in early trade as Goldman Sachs said the latest round of U.S. sanctions against Russia haven’t had a significant impact on the country’s oil exports.",
+      "category": "商業",
+      "source": "WSJ.com: Markets",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "The Extra Reward for Owning Stocks Over Bonds Has Disappeared",
+      "url": "https://www.wsj.com/articles/the-extra-reward-for-owning-stocks-over-bonds-has-disappeared-c3f9c223?mod=rss_markets_main",
+      "summary": "There is little sign of crimped demand for equities among individual investors, who remain bullish after two years of blockbuster gains.",
+      "category": "商業",
+      "source": "WSJ.com: Markets",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Heard on the Street's Stock-Picking Series",
+      "url": "https://www.wsj.com/articles/heard-on-the-streets-stock-picking-series-98f04640?mod=rss_markets_main",
+      "summary": "Check out the stocks Heard on the Street writers favor in their eighth annual stock-picking contest.",
+      "category": "商業",
+      "source": "WSJ.com: Markets",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Great Egret at NASA Kennedy",
+      "url": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
+      "summary": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of the more than 330 native and migratory bi",
+      "category": "宇宙",
+      "source": "NASA",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+      "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
+      "summary": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation an",
+      "category": "宇宙",
+      "source": "NASA",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Hubble Reveals the Darker Side of Star Formation",
+      "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+      "summary": "This Hubble image features a rarely seen site of star formation, the Coalsack Nebula.",
+      "category": "宇宙",
+      "source": "NASA",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+      "summary": "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wri",
+      "category": "宇宙",
+      "source": "NASA",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Many Shades of Lake Magadi",
+      "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+      "summary": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
+      "category": "宇宙",
+      "source": "NASA",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "NASA Invites Media to Boeing’s Starliner Launch",
+      "url": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+      "summary": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the s",
+      "category": "宇宙",
+      "source": "NASA",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Cyclones Spinning in Opposite Directions",
+      "url": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+      "summary": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the i",
+      "category": "宇宙",
+      "source": "NASA",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "NASA Data to Discovery Challenge",
+      "url": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
+      "summary": "The NASA Data to Discovery Challenge invites researchers to mine, integrate, and interpret existing OSDR data to produce new, publishable findings that help protect crew health and sustain food systems for Artemis and future lunar and Mars missions.",
+      "category": "宇宙",
+      "source": "NASA",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+      "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+      "summary": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation wri",
+      "category": "宇宙",
+      "source": "NASA",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Record Heat in California’s Coastal Waters",
+      "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+      "summary": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+      "category": "宇宙",
+      "source": "NASA",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "G20 Live Updates: Energy and A.I. at Center of Summit’s Final Day",
+      "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
+      "summary": "Some officials at the summit have expressed concerns about the conflict in the Middle East and its effect on fuel prices. President Trump is set to end the two-day event by dining with China’s leader, Xi Jinping.",
+      "category": "時事",
+      "source": "NYT > World News",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
+      "url": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
+      "summary": "More than half a century of central planning left Cuba’s agriculture sector fragile. U.S. sanctions, and now an oil blockade, have collapsed food production to a wartime scale.",
+      "category": "時事",
+      "source": "NYT > World News",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
+      "url": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
+      "summary": "Even Gadi Eisenkot thought the odds were against him after a disappointing election result. The former military chief overcame repeated hurdles to oust Benjamin Netanyahu.",
+      "category": "時事",
+      "source": "NYT > World News",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates",
+      "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html",
+      "summary": "A G20 snubbing of President Volodymyr Zelensky and a holiday truce announced without Ukrainian input were taken as indicating that Ukraine came second to Russia.",
+      "category": "時事",
+      "source": "NYT > World News",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Man Who Fled to U.S. Over Persecution as a Christian Faces Return to Eritrea",
+      "url": "https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html",
+      "summary": "A 26-year-old Pentecostal carpenter is an example of how people deported by the Trump administration to third countries face forcible returns despite U.S. court orders.",
+      "category": "時事",
+      "source": "NYT > World News",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "‘Calling Hospital After Hospital’: South Korea’s E.R. Fix Yet to Reach Patients",
+      "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html",
+      "summary": "A new system is meant to help people find emergency care quickly, the government has declared. But the new rules are months away from taking effect.",
+      "category": "時事",
+      "source": "NYT > World News",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
+      "url": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
+      "summary": "A government decree freed hundreds of detainees ahead of Christmas, but rights advocates warn that the state’s repressive system remains intact.",
+      "category": "時事",
+      "source": "NYT > World News",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "South Korea’s Plan to Keep Up in the A.I. Race: Free Access for Everyone",
+      "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html",
+      "summary": "Locally developed A.I. agents are the latest in South Korea’s yearslong push to compete with industry leaders like the United States and China.",
+      "category": "時事",
+      "source": "NYT > World News",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Honor, Shields and Swagger: The Legend of Zulu Stick Fighting in South Africa",
+      "url": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html",
+      "summary": "Young men in South Africa are maintaining a centuries-old practice, uniting their communities and history, even as unemployment dims their future.",
+      "category": "時事",
+      "source": "NYT > World News",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Earthquake in Northwest China Kills at Least 62",
+      "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
+      "summary": "Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, damaging thousands of homes.",
+      "category": "時事",
+      "source": "NYT > World News",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Dozens of Miners Missing After Deadly Blast in India",
+      "url": "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html",
+      "summary": "Carbon monoxide levels have prevented rescuers from reaching workers trapped underground after an explosion, officials said.",
+      "category": "時事",
+      "source": "NYT > World News",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
+      "url": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
+      "summary": "As China bites into European industry, Brussels is racing to keep the continent in business.",
+      "category": "時事",
+      "source": "NYT > World News",
+      "keywords": [],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
+      "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+      "summary": "Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.",
+      "category": "時事",
+      "source": "NYT > World News",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Xi Warns Europe Not to Try to Cut China Out",
+      "url": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
+      "summary": "China’s leader, Xi Jinping, played down Europe’s trade complaints as temporary difficulties, even as the region’s trade deficit tops $1 billion a day.",
+      "category": "時事",
+      "source": "NYT > World News",
+      "keywords": [
+        "AI"
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "title": "Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump",
+      "url": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html",
+      "summary": "Russian officials circulated photos of Marco Rubio, JD Vance, Elon Musk and others partying with Sergey V. Lavrov at a Group of 20 dinner hosted by President Trump.",
+      "category": "時事",
+      "source": "NYT > World News",
+      "keywords": [],
+      "date": "2026-12-16"
+    }
+  ]
+}
