@@ -21694,5 +21694,377 @@
     "keywords": [],
     "url": "https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html",
     "category": "時事"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+    "keywords": [
+      "AI"
+    ],
+    "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+    "category": "科技"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+    "keywords": [],
+    "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+    "category": "科技"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+    "keywords": [],
+    "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+    "category": "科技"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+    "keywords": [
+      "AI"
+    ],
+    "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+    "category": "科技"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+    "keywords": [
+      "AI"
+    ],
+    "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+    "category": "科技"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+    "keywords": [
+      "AI"
+    ],
+    "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+    "category": "科技"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+    "keywords": [
+      "AI"
+    ],
+    "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+    "category": "科技"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Another AI employee leaves Google over frontier pacing concerns",
+    "keywords": [
+      "AI"
+    ],
+    "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+    "category": "科技"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+    "keywords": [
+      "AI"
+    ],
+    "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "category": "科技"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Proton takes on Google Translate with a privacy-focused translation service",
+    "keywords": [
+      "AI"
+    ],
+    "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+    "category": "科技"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Earendil releases Pi Roam, an open source agentic operating system",
+    "keywords": [
+      "AI"
+    ],
+    "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "category": "科技"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+    "keywords": [
+      "AI"
+    ],
+    "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+    "category": "科技"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
+    "keywords": [],
+    "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+    "category": "科技"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+    "keywords": [
+      "AI"
+    ],
+    "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+    "category": "科技"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+    "keywords": [
+      "AI"
+    ],
+    "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "category": "科技"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Nvidia scandal propels Congress to crack down on chip exports",
+    "keywords": [
+      "AI"
+    ],
+    "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+    "category": "科技"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Congress approves warrantless surveillance — but swears change is coming",
+    "keywords": [],
+    "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+    "category": "科技"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+    "keywords": [],
+    "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+    "category": "科技"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+    "keywords": [],
+    "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+    "category": "科技"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Anthropic debuts new models with controversial restrictions on AI research",
+    "keywords": [
+      "AI"
+    ],
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "category": "科技"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
+    "keywords": [],
+    "url": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
+    "category": "科技"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+    "keywords": [],
+    "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+    "category": "科技"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
+    "keywords": [],
+    "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
+    "category": "科技"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "The AirPods Max 2 are still down to their lowest price",
+    "keywords": [
+      "AI"
+    ],
+    "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
+    "category": "科技"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+    "keywords": [
+      "AI"
+    ],
+    "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+    "category": "科技"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+    "keywords": [
+      "AI"
+    ],
+    "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+    "category": "宇宙"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "NASA Awards Contracts to Expand Moon Base Development",
+    "keywords": [],
+    "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+    "category": "宇宙"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+    "keywords": [
+      "AI"
+    ],
+    "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+    "category": "宇宙"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "NASA Looks Ahead to Moon Base Mission Control",
+    "keywords": [],
+    "url": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+    "category": "宇宙"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+    "keywords": [],
+    "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+    "category": "宇宙"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+    "keywords": [],
+    "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
+    "category": "宇宙"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
+    "keywords": [],
+    "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+    "category": "宇宙"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+    "keywords": [],
+    "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+    "category": "宇宙"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+    "keywords": [],
+    "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+    "category": "宇宙"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+    "keywords": [],
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+    "category": "宇宙"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+    "keywords": [
+      "AI"
+    ],
+    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+    "category": "時事"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
+    "keywords": [
+      "AI"
+    ],
+    "url": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
+    "category": "時事"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Israel’s Defense Minister Gives Trump’s Board of Peace 90 Days to Disarm Hamas",
+    "keywords": [
+      "AI"
+    ],
+    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-gaza-eisenkot-liberman-board-of-peace.html",
+    "category": "時事"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
+    "keywords": [
+      "AI"
+    ],
+    "url": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
+    "category": "時事"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
+    "keywords": [],
+    "url": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html",
+    "category": "時事"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "What We Know About Iran’s Military Budget",
+    "keywords": [
+      "AI"
+    ],
+    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
+    "category": "時事"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
+    "keywords": [],
+    "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
+    "category": "時事"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Israel Boosts Security Around Minister Amid Right-Wing Protests",
+    "keywords": [
+      "AI"
+    ],
+    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html",
+    "category": "時事"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
+    "keywords": [
+      "AI"
+    ],
+    "url": "https://www.nytimes.com/2026/12/21/world/europe/trump-eu-migration-questionnaire.html",
+    "category": "時事"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
+    "keywords": [],
+    "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
+    "category": "時事"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Drone Strike in Iraq Kills Several Iranians",
+    "keywords": [],
+    "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+    "category": "時事"
   }
 ]
